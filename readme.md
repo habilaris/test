@@ -1,8 +1,3 @@
-Here’s a clean, professional **`README.md`** version of your Git command guide — formatted for GitHub or any code editor (VS Code, etc.) with headers, emoji sections, and code blocks for easy reading:
-
----
-
-````markdown
 # 🧠 Git Command Guide for Beginners
 
 A concise, professional reference of essential Git commands — each with a one-line explanation of what it does.
